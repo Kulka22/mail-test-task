@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Обработка To и Copy</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+</head>
+<body>
+    <main class="workspace">
+        <form id="copy-form" class="panel" aria-labelledby="input-title">
+            <h2 id="input-title">Исходные данные</h2>
+
+            <div class="field">
+                <label for="to">To</label>
+                <textarea id="to" rows="3" spellcheck="false" autocapitalize="off">q.qweshnikov@batut.com; w.petrov@alfa.com;</textarea>
+            </div>
+
+            <div class="field">
+                <label for="copy">Copy</label>
+                <textarea id="copy" rows="3" spellcheck="false" autocapitalize="off">f.patit@buisness.com</textarea>
+            </div>
+
+            <button id="submit" type="submit">Обработать</button>
+            <p id="error" class="error" role="alert" hidden></p>
+        </form>
+
+        <section class="panel result" aria-labelledby="result-title">
+            <h2 id="result-title">Результат</h2>
+
+            <div class="field">
+                <label for="result-to">To</label>
+                <textarea id="result-to" rows="3" readonly></textarea>
+            </div>
+
+            <div class="field">
+                <label for="result-copy">Copy</label>
+                <textarea id="result-copy" rows="3" readonly></textarea>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
